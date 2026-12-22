@@ -3,7 +3,7 @@
 Mahasiswa Informatika di UIN SMH Banten yang fokus di **Web Development**. Suka membangun aplikasi web yang fungsional, rapi, dan enak dipakai—mulai dari frontend interaktif sampai backend dengan PHP & Laravel.
 
 - 🌐 Live Project: [Vyzetta Caffe](https://vyzetta.my.id)
-- 💼 Portfolio: [sites.google.com/view/muhfiz-portofolio](https://sites.google.com/view/zauzi-personal-portofolio/home)
+- 💼 Portfolio: [https://sites.google.com/view/zauzi-personal-portofolio/home](https://sites.google.com/view/zauzi-personal-portofolio/home)
 
 ### Tech Stack
 [https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white]
